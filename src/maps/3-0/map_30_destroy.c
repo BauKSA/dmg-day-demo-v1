@@ -1,4 +1,4 @@
-#pragma bank 4
+#pragma bank 7
 
 #include "maps/3-0/map_30.h"
 #include "maps/utils/map_data.h"

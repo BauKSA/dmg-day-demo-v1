@@ -1,4 +1,4 @@
-#pragma bank 4
+#pragma bank 7
 
 #include "../../../assets/sprites/backgrounds/maps/3-2/map_3-2.h"
 

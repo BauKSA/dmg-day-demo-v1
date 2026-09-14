@@ -1,7 +1,8 @@
-#pragma bank 4
+#pragma bank 7
 
 #include "engine/animation.h"
 #include "engine/draw.h"
+#include "engine/flip.h"
 
 #include "core/characters/npcs.h"
 #include "core/characters/npc_stats_map.h"
@@ -22,7 +23,18 @@ void Map_30_Update(Scene *scene)
   Map_30_CheckInput();
 
   update_animation(animation);
-  update_animation(&animation[npc_1]);
+
+  frame++;
+  if (frame >= 120)
+  {
+    frame = 0;
+    if (flipped[npc_1] == 0)
+      flipped[npc_1] = 1;
+    else
+      flipped[npc_1] = 0;
+
+    flip_spr(npc_1, flipped[npc_1]);
+  }
 
   draw_actor(player);
   draw_actor(npc_1);

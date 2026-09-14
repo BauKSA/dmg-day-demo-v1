@@ -2,6 +2,8 @@
 
 #include "engine/animation.h"
 
+uint8_t frame = 0;
+
 AnimationComponent animation[MAX_ENTITIES];
 
 void init_animation(
@@ -51,7 +53,7 @@ void set_animation(AnimationComponent *anim_comp, uint8_t anim_index)
 {
     if (anim_comp->current == anim_index)
         return;
-        
+
     anim_comp->current = anim_index;
     Animation *anim = &anim_comp->animations[anim_index];
     anim->current_frame = 0;

@@ -1,4 +1,4 @@
-#pragma bank 3
+#pragma bank 6
 
 #include "maps/2-2/map_22.h"
 

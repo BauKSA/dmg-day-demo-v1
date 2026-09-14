@@ -37,4 +37,6 @@ void update_animation(AnimationComponent *anim_comp);
 
 void set_animation(AnimationComponent *anim_comp, uint8_t anim_index);
 
+extern uint8_t frame;
+
 #endif // ANIMATION_H

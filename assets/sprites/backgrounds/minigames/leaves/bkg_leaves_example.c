@@ -1,4 +1,4 @@
-#pragma bank 6
+#pragma bank 9
 
 const unsigned char bkg_leaves_example_tileset[] = {
 	// Tile 1

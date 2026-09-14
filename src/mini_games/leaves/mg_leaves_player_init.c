@@ -1,4 +1,4 @@
-#pragma bank 6
+#pragma bank 9
 
 #include "../../../assets/sprites/mini_game/broom/broom.h"
 

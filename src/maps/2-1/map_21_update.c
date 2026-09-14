@@ -1,4 +1,4 @@
-#pragma bank 3
+#pragma bank 6
 
 #include "engine/animation.h"
 #include "engine/draw.h"

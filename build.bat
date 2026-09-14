@@ -2,7 +2,7 @@
 setlocal enabledelayedexpansion
 
 :: 1. Definir rutas
-set GBDK_LCC="C:\Program Files\GBDK\bin\lcc.exe"
+set GBDK_LCC="C:\libs\GBDK\bin\lcc.exe"
 set PROJECT_DIR=%~dp0
 set BUILD_DIR=%PROJECT_DIR%build
 set BIN_DIR=%PROJECT_DIR%bin
@@ -34,7 +34,7 @@ mkdir "%BIN_DIR%"
     )
 
     echo [3/3] Linkeando ROM...
-    %GBDK_LCC% -debug -Wl-yt1 -Wl-yo8 -o "%ROM_OUT%" !REL_OBJS!
+    %GBDK_LCC% -debug -Wl-yt1 -Wl-yo16 -o "%ROM_OUT%" !REL_OBJS!
 
     popd
     

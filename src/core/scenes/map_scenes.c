@@ -24,13 +24,16 @@
 // MINI JUEGOS
 #include "mini_games/leaves/mg_leaves.h"
 
-#define MAP_0_BANK 1
-#define MAP_1_BANK 2
-#define MAP_2_BANK 3
-#define MAP_3_BANK 4
-#define MENU_BANK 2 // A corregir. Seguramente termine siendo el banco 5
-#define INVENTORY_BANK 2
-#define MG_BANK 6
+#define MENU_BANK 2
+#define INVENTORY_BANK 3
+
+#define MAP_0_BANK 4
+#define MAP_1_BANK 5
+#define MAP_2_BANK 6
+#define MAP_3_BANK 7
+//#define MAP_4_BANK 8
+
+#define MG_LEAVES 9
 
 Scene *scene_manager_MapScene(enum AllScenes scene)
 {
@@ -109,7 +112,7 @@ Scene *scene_manager_MapScene(enum AllScenes scene)
 
   // MINI JUEGOS
   case MG_LEAVES:
-    SWITCH_ROM_MBC1(MG_BANK);
+    SWITCH_ROM_MBC1(MG_LEAVES);
     Mg_Leaves_Create();
     return &Mg_Leaves;
   default:

@@ -1,4 +1,4 @@
-#pragma bank 6
+#pragma bank 9
 
 #include <gb/gb.h>
 #include "mini_games/leaves/mg_leaves.h"

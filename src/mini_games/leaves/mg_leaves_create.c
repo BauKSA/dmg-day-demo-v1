@@ -1,4 +1,4 @@
-#pragma bank 6
+#pragma bank 9
 
 #include "core/scenes/scene.h"
 #include "core/definitions/mgm_states.h"
@@ -10,7 +10,7 @@ void Mg_Leaves_Create(void)
 {
     Mg_Leaves.init = Mg_Leaves_Init;
     Mg_Leaves.update = Mg_Leaves_Update;
-    Mg_Leaves.bank = 6;
+    Mg_Leaves.bank = 9;
 
     MGM_states.mg_leaves = MGM_ACTIVE;
 }

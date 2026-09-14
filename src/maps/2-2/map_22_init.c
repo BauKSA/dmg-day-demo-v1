@@ -1,4 +1,4 @@
-#pragma bank 3
+#pragma bank 6
 
 #include "maps/2-2/map_22.h"
 #include "maps/2-2/map_22_collision.h"
@@ -34,6 +34,8 @@ void Map_22_Init(Scene *scene, Entity scene_player)
     CurrentMapData.event_count = 1;
     CurrentMapData.event_active = 0;
     CurrentMapData.events[0] = Map_22_Event;
+
+    frame = 0;
 
     set_bkg_tiles(0, 0, 20, 18, map_2_2_tilemap);
 

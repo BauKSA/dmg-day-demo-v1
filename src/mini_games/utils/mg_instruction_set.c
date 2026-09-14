@@ -1,4 +1,4 @@
-#pragma bank 6
+#pragma bank 9
 
 #include "../assets/chars/chars.h"
 #include "../assets/chars/numbers.h"

@@ -1,4 +1,4 @@
-#pragma bank 4
+#pragma bank 7
 
 #include "core/definitions/language.h"
 #include "core/characters/npc_lines.h"

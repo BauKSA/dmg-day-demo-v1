@@ -1,4 +1,4 @@
-#pragma bank 3
+#pragma bank 6
 
 #include "maps/2-2/map_22.h"
 #include "maps/utils/map_data.h"
@@ -7,6 +7,8 @@
 #include "engine/position.h"
 #include "engine/render.h"
 #include "engine/load.h"
+#include "engine/flip.h"
+
 #include "core/definitions/name.h"
 #include "core/characters/npcs.h"
 
@@ -16,6 +18,7 @@ void Map_22_InitNPC()
 {
     position.x[npc_1] = 38;
     position.y[npc_1] = 75;
+    flipped[npc_1] = 0;
 
     char npc_name[10] = "martin";
     for (size_t i = 0; npc_name[i] != '\0'; i++)
@@ -33,8 +36,7 @@ void Map_22_InitNPC()
         spr_Martin_down00,
         spr_Martin_down01,
         spr_Martin_down02,
-        spr_Martin_down03
-    };
+        spr_Martin_down03};
 
     init_animation(npc_1, &animation[npc_1], 0, npc_patrol, 1, DEFAULT_ANIMATION_SPEED, 4);
 }

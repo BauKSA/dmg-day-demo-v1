@@ -1,4 +1,4 @@
-#pragma bank 3
+#pragma bank 6
 
 #include "engine/animation.h"
 #include "engine/draw.h"
@@ -20,7 +20,6 @@ void Map_22_Update(Scene *scene)
   Map_PlayerMovement();
 
   update_animation(&animation[player]);
-  // update_animation(&animation[npc_1]);
 
   frame++;
   if (frame >= 120)

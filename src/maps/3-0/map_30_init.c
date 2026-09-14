@@ -1,4 +1,4 @@
-#pragma bank 4
+#pragma bank 7
 
 #include "../../../assets/sprites/backgrounds/maps/3-0/map_3-0.h"
 
@@ -27,6 +27,8 @@ void Map_30_Init(Scene *scene, Entity scene_player)
   init_player();
   Map_30_InitNPC();
   Map_30_InitDialogues();
+
+  frame = 0;
 
   CurrentMapData.npc_count = 1;
   CurrentMapData.npc[0] = npc_1;

@@ -1,4 +1,4 @@
-#pragma bank 3
+#pragma bank 6
 
 #include "maps/2-1/map_21_collision.h"
 

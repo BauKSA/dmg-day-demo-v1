@@ -1,4 +1,4 @@
-#pragma bank 3
+#pragma bank 6
 #include "map_2-2.h"
 
 const unsigned char map_2_2_tilemap[] = {
