@@ -4,6 +4,7 @@
 #include "engine/input.h"
 #include "engine/load.h"
 #include "engine/position.h"
+#include "engine/flip.h"
 
 #include "core/scenes/scene.h"
 #include "core/scenes/scene_manager.h"
@@ -32,6 +33,11 @@ void SceneManager_CleanScreen()
   position.y[player] = 0;
   position.y[npc_1] = 0;
   position.y[npc_2] = 0;
+
+  flipped[npc_1] = 0;
+  flipped[npc_2] = 0;
+  flip_spr(npc_1, flipped[npc_1]);
+  flip_spr(npc_2, flipped[npc_2]);
 
   draw_actor(player);
   draw_actor(npc_1);

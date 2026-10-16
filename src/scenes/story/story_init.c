@@ -17,24 +17,26 @@ void Story_Init(Scene *scene, Entity player)
 
     if (language == SPANISH)
     {
-        story_lines[0] = "hoy sale la nueva";
-        story_lines[1] = "game boy! pero";
-        story_lines[2] = "todavia no la";
-        story_lines[3] = "voy a comprar...";
-        story_lines[4] = "esto es solo";
-        story_lines[5] = "una demo";
+        story_lines[0] = "hoy sale la";
+        story_lines[1] = "nueva game boy!";
+        story_lines[2] = "pero todavia no";
+        story_lines[3] = "la voy a comprar";
+        story_lines[4] = "";
+        story_lines[5] = "esto es solo";
+        story_lines[6] = "una demo";
     }
     else
     {
         story_lines[0] = "new game boy is";
-        story_lines[1] = "out today! i will";
-        story_lines[2] = "bunk off school";
-        story_lines[3] = "and try to get";
-        story_lines[4] = "some money so i";
-        story_lines[5] = "can buy it";
+        story_lines[1] = "out today! but";
+        story_lines[2] = "i can't afford";
+        story_lines[3] = "it yet...";
+        story_lines[4] = "";
+        story_lines[5] = "this is just a";
+        story_lines[6] = "demo, you know";
     }
 
-    story_lines_count = 6;
+    story_lines_count = 7;
     ended = 0;
     actual_story_line = 0;
     actual_line_char = 0;

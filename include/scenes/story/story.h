@@ -10,7 +10,7 @@ void Story_Update(Scene *scene);
 void Story_Create(void);
 
 extern Scene Story;
-extern StoryLine story_lines[6];
+extern StoryLine story_lines[7];
 extern uint8_t story_lines_count;
 extern uint8_t story_lines_rate;
 extern uint8_t story_lines_timer;

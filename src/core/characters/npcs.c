@@ -56,20 +56,22 @@ void Scene_DrawNPCLine(
 
     DialoguePerRelation *dialogue_ptr = CurrentNPCDialogues[npc_index];
 
-    Line *first_line = &(*dialogue_ptr)[relation][humor][0];
-    Line *second_line = &(*dialogue_ptr)[relation][humor][1];
+    Line first_id = (*dialogue_ptr)[relation][humor][0];
+    Line second_id = (*dialogue_ptr)[relation][humor][1];
 
     // Primera línea de diálogo
-    for (size_t i = 0; (*first_line)[i] != '\0'; i++)
+    const char *txt = GetText(npc_index, first_id);
+    for (uint8_t i = 0; txt[i] != '\0'; i++)
     {
-        uint8_t tile = char_to_tile((*first_line)[i]) + CHARS_TILESET_START;
+        uint8_t tile = char_to_tile(txt[i]) + CHARS_TILESET_START;
         set_bkg_tiles(i + TEXT_START_X, TEXT_START_Y, 1, 1, &tile);
     }
 
-    // Segunda línea de diálogo
-    for (size_t i = 0; (*second_line)[i] != '\0'; i++)
+    // Segunda línea de diálogo (GetText pisa el buffer, por eso va DESPUÉS de dibujar la primera)
+    txt = GetText(npc_index, second_id);
+    for (uint8_t i = 0; txt[i] != '\0'; i++)
     {
-        uint8_t tile = char_to_tile((*second_line)[i]) + CHARS_TILESET_START;
+        uint8_t tile = char_to_tile(txt[i]) + CHARS_TILESET_START;
         set_bkg_tiles(i + TEXT_START_X, TEXT_START_Y + 1, 1, 1, &tile);
     }
 

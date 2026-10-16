@@ -10,13 +10,9 @@ void Map_30_Destroy(Scene *scene)
 {
     if (Map_VisitCount[MAP_30 - MAP_COUNT_INIT] == 1)
     {
-        if (dialogue_phase[(uint8_t)NPC_ESCOBA] == 0)
+        if (dialogue_phase[(uint8_t)NPC_ESCOBA] == 1)
         {
             relation_stats[(uint8_t)NPC_ESCOBA] = 0;
-        }
-        else
-        {
-            relation_stats[(uint8_t)NPC_ESCOBA] = 2;
         }
     }
 }

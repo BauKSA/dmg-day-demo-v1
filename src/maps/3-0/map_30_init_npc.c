@@ -32,14 +32,15 @@ void Map_30_InitNPC()
 
   render.tile_start[npc_1] = 0;
   render.tile_count[npc_1] = 4;
-  render.vertical[npc_1] = TRUE;
+  render.vertical[npc_1] = 1;
 
   const unsigned char *npc_sprite[] = {
       // primer frame
       spr_ViejaEscoba00,
       spr_ViejaEscoba01,
       spr_ViejaEscoba02,
-      spr_ViejaEscoba03};
+      spr_ViejaEscoba03
+    };
 
   init_animation(npc_1, &animation[npc_1], 0, npc_sprite, 2,
                  DEFAULT_ANIMATION_SPEED * 2, 4);

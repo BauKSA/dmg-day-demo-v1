@@ -31,7 +31,15 @@
 #define MAP_1_BANK 5
 #define MAP_2_BANK 6
 #define MAP_3_BANK 7
-//#define MAP_4_BANK 8
+/*
+#define MG_LEAVES_BANK 8
+#define MG_HOMEWORK_BANK 9
+#define MG_FOOTBALL_BANK 10
+#define MG_FINAL_BANK 11
+#define END_SCENES_BANK 12
+#define MUSIC_BANK 13
+*/
+
 
 #define MG_LEAVES 9
 

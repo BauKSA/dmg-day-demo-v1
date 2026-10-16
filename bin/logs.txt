@@ -1,4 +1,4 @@
-=== Iniciando compilación: 14/09/2026 17:43:29,05 ===
+=== Iniciando compilación: 15/10/2026 21:02:19,81 ===
 [1/3] Compilando cada archivo .c...
 Compilando: buttons.c
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\assets\chars\buttons.h:11: warning 283: function declarator with no prototype
@@ -83,7 +83,7 @@ C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\main.c:35: w
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\main.c:83: warning 154: converting integral to pointer without a cast
 from type 'unsigned-char fixed'
   to type 'unsigned-char generic* fixed'
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\main.c:95: warning 154: converting integral to pointer without a cast
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\main.c:93: warning 154: converting integral to pointer without a cast
 from type 'unsigned-char fixed'
   to type 'unsigned-char generic* fixed'
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\main.c:80: warning 155: converting pointer to integral without a cast
@@ -105,10 +105,10 @@ include/music.h:16: warning 283: function declarator with no prototype
 include/music.h:17: warning 283: function declarator with no prototype
 include/maps/utils/auto_clean.h:8: warning 283: function declarator with no prototype
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:35: warning 283: function declarator with no prototype
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:168: warning 112: function 'cache_player_position' implicit declaration
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:95: warning 158: overflow in implicit constant conversion
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:96: warning 158: overflow in implicit constant conversion
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:168: warning 84: 'auto' variable 'cache_player_position' may be used before initialization
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:170: warning 112: function 'cache_player_position' implicit declaration
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:97: warning 158: overflow in implicit constant conversion
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:98: warning 158: overflow in implicit constant conversion
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\characters\npcs.c:170: warning 84: 'auto' variable 'cache_player_position' may be used before initialization
 Compilando: npc_lines.c
 include/core/characters/npcs.h:12: warning 283: function declarator with no prototype
 Compilando: player.c
@@ -133,24 +133,24 @@ include/maps/utils/map_data.h:25: warning 283: function declarator with no proto
 include/maps/utils/map_data.h:50: warning 283: function declarator with no prototype
 include/mini_games/leaves/mg_leaves.h:17: warning 283: function declarator with no prototype
 include/mini_games/leaves/mg_leaves.h:59: warning 283: function declarator with no prototype
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:50: warning 126: unreachable code
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:55: warning 126: unreachable code
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:60: warning 126: unreachable code
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:65: warning 126: unreachable code
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:70: warning 126: unreachable code
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:58: warning 126: unreachable code
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:63: warning 126: unreachable code
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:68: warning 126: unreachable code
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:73: warning 126: unreachable code
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\map_scenes.c:78: warning 126: unreachable code
 Compilando: scene_manager.c
-include/core/scenes/scene_manager.h:18: warning 283: function declarator with no prototype
 include/core/characters/npcs.h:12: warning 283: function declarator with no prototype
+include/core/scenes/scene_manager.h:18: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:25: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:50: warning 283: function declarator with no prototype
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:24: warning 283: function declarator with no prototype
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:88: warning 94: comparison is always false due to limited range of data type
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:77: warning 154: converting integral to pointer without a cast
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:25: warning 283: function declarator with no prototype
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:94: warning 94: comparison is always false due to limited range of data type
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:83: warning 154: converting integral to pointer without a cast
 from type 'const-unsigned-char literal'
   to type 'struct Scene generic* fixed'
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:89: warning 126: unreachable code
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:131: warning 110: conditional flow changed by optimizer: so said EVELYN the modified DOG
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:133: warning 126: unreachable code
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:95: warning 126: unreachable code
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:137: warning 110: conditional flow changed by optimizer: so said EVELYN the modified DOG
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\core\scenes\scene_manager.c:139: warning 126: unreachable code
 Compilando: action.c
 include/core/scenes/scene_manager.h:18: warning 283: function declarator with no prototype
 include/music.h:10: warning 283: function declarator with no prototype
@@ -231,6 +231,9 @@ include/core/characters/npcs.h:12: warning 283: function declarator with no prot
 include/maps/utils/map_data.h:25: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:50: warning 283: function declarator with no prototype
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\2-2\map_22_dialogues.c:24: warning 283: function declarator with no prototype
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\2-2\map_22_dialogues.c:12: warning 147: excess elements in array of chars initializer after 'dialogue_00'
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\2-2\map_22_dialogues.c:17: warning 147: excess elements in array of chars initializer after 'dialogue_00_en'
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\2-2\map_22_dialogues.c:22: warning 147: excess elements in array of chars initializer after 'dialogue_01'
 Compilando: map_22_init.c
 include/core/characters/npcs.h:12: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:25: warning 283: function declarator with no prototype
@@ -262,6 +265,8 @@ C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\2-3\map
 Compilando: map_23_dialogues.c
 include/core/characters/npcs.h:12: warning 283: function declarator with no prototype
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\2-3\map_23_dialogues.c:18: warning 283: function declarator with no prototype
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\2-3\map_23_dialogues.c:11: warning 147: excess elements in array of chars initializer after 'dialogue_00_23_es'
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\2-3\map_23_dialogues.c:16: warning 147: excess elements in array of chars initializer after 'dialogue_00_23_en'
 Compilando: map_23_init.c
 include/maps/utils/map_data.h:25: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:50: warning 283: function declarator with no prototype
@@ -302,8 +307,7 @@ Compilando: map_30_dialogues.c
 include/maps/utils/map_data.h:25: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:50: warning 283: function declarator with no prototype
 include/core/characters/npcs.h:12: warning 283: function declarator with no prototype
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\3-0\map_30_dialogues.c:72: warning 283: function declarator with no prototype
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\3-0\map_30_dialogues.c:55: warning 147: excess elements in array of chars initializer after 'dialogue_2_30_en'
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\3-0\map_30_dialogues.c:157: warning 283: function declarator with no prototype
 Compilando: map_30_init.c
 include/core/characters/npcs.h:12: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:25: warning 283: function declarator with no prototype
@@ -336,6 +340,8 @@ C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\3-1\map
 Compilando: map_31_dialogues.c
 include/core/characters/npcs.h:12: warning 283: function declarator with no prototype
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\3-1\map_31_dialogues.c:21: warning 283: function declarator with no prototype
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\3-1\map_31_dialogues.c:12: warning 147: excess elements in array of chars initializer after 'dialogue_00_31_en'
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\3-1\map_31_dialogues.c:18: warning 147: excess elements in array of chars initializer after 'dialogue_00_31_es'
 Compilando: map_31_init.c
 include/maps/utils/map_data.h:25: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:50: warning 283: function declarator with no prototype
@@ -394,8 +400,6 @@ C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\utils\m
 Compilando: map_data.c
 include/maps/utils/map_data.h:25: warning 283: function declarator with no prototype
 include/maps/utils/map_data.h:50: warning 283: function declarator with no prototype
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\utils\map_data.c:6: warning 158: overflow in implicit constant conversion
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\utils\map_data.c:7: warning 158: overflow in implicit constant conversion
 Compilando: map_player_movement.c
 include/core/scenes/scene_manager.h:18: warning 283: function declarator with no prototype
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\maps\utils\map_player_movement.c:12: warning 283: function declarator with no prototype
@@ -564,14 +568,16 @@ C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:23: warning 196: pointer target lost const qualifier
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:24: warning 196: pointer target lost const qualifier
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:25: warning 196: pointer target lost const qualifier
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:29: warning 196: pointer target lost const qualifier
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:26: warning 196: pointer target lost const qualifier
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:30: warning 196: pointer target lost const qualifier
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:31: warning 196: pointer target lost const qualifier
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:32: warning 196: pointer target lost const qualifier
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:33: warning 196: pointer target lost const qualifier
 C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:34: warning 196: pointer target lost const qualifier
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:40: warning 85: in function Story_Init unreferenced function argument : 'scene'
-C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:40: warning 85: in function Story_Init unreferenced function argument : 'player'
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:35: warning 196: pointer target lost const qualifier
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:36: warning 196: pointer target lost const qualifier
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:42: warning 85: in function Story_Init unreferenced function argument : 'scene'
+C:\Users\Bau_M\OneDrive\Desktop\GameDev\Gameboy\dmg-day-demo-v1\src\scenes\story\story_init.c:42: warning 85: in function Story_Init unreferenced function argument : 'player'
 Compilando: story_update.c
 include/../assets/chars/buttons.h:11: warning 283: function declarator with no prototype
 include/core/scenes/scene_manager.h:18: warning 283: function declarator with no prototype

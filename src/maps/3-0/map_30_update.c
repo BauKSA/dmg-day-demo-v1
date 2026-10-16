@@ -25,7 +25,7 @@ void Map_30_Update(Scene *scene)
   update_animation(animation);
 
   frame++;
-  if (frame >= 120)
+  if (frame >= 60)
   {
     frame = 0;
     if (flipped[npc_1] == 0)
