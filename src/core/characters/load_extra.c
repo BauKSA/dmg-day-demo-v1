@@ -1,5 +1,3 @@
-#pragma bank 6
-
 #include "engine/load.h"
 #include "core/characters/extra_actor.h"
 
